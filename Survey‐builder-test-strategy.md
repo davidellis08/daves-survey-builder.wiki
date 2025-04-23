@@ -24,11 +24,13 @@ This QA plan outlines the approach for testing the survey system, which allows u
 ## Scope
 
 ### In Scope
+Manual regression testing of:
 - Survey creation with sections, page, and question types
 - Multi-page survey with sections, pages and question types
 - Anonymous response collection and review
 - Survey response analytics
 - Survey submission functionality
+Automation testing of critical user flows
 
 ### Out of Scope
 - User authentication
