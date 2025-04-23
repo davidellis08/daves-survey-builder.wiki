@@ -37,11 +37,11 @@ Automation testing of critical user flows
 
 ## Tools
 
-Regression test case creation - Gherkin
-Regression test case execution tracking - Google sheets
-Automated API testing - Postman
-Documentation - Github wiki
-Defect tracking - JIRA (out of scope)
+* Regression test case creation - Gherkin
+* Regression test case execution tracking - Google sheets
+* Automated API testing - Postman
+* Documentation - Github wiki
+* Defect tracking - JIRA (out of scope)
 
 ## Test Types
 
