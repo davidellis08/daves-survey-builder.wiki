@@ -1,5 +1,4 @@
 Welcome to the daves-survey-builder wiki!
-Welcome to the daves-survey-builder wiki!
 
 # QA Plan - Survey Builder
 
@@ -13,14 +12,10 @@ This QA plan outlines the approach for testing the survey system, which allows u
 * Response analytics
 * Review submission functionality
 
----
-
 ## Objectives
 
 * Create a manual regression test pack
 * Write automated test cases for critical user flows
-
----
 
 ## Scope
 
@@ -40,8 +35,6 @@ Automation testing of critical user flows
 - Accessibility
 - Browser compatibility
 
----
-
 ## Tools
 
 Regression test case creation - Gherkin
@@ -49,8 +42,6 @@ Regression test case execution tracking - Google sheets
 Automated API testing - Postman
 Documentation - Github wiki
 Defect tracking - JIRA (out of scope)
-
----
 
 ## Test Types
 
@@ -64,15 +55,12 @@ Defect tracking - JIRA (out of scope)
 ### 3. Usability 
 - Manual common sense checks for survey navigation and UI consistency
 
----
-
 ## Test Artifacts
 
 - **Gherkin Scenarios**: Stored in Github & Google Sheets
 - **Manual Test Cases**: Execution tracked in Google Sheets
 - **Automated API Tests**: Postman collection  < github link?>
 - **Bug Reports**: tbc
----
 
 ## Entry and Exit Criteria
 
@@ -85,8 +73,6 @@ Defect tracking - JIRA (out of scope)
 - Regression pack completed
 - Automated tests passed
 
----
-
 ## Roles & Responsibilities
 
 | Role          | Responsibility                   |
@@ -94,8 +80,6 @@ Defect tracking - JIRA (out of scope)
 | Test Engineer | Create manual and automated tests|
 | Developer     | Fix issues                       |
 | Product Owner | Provide business scenarios |
-
----
 
 ## Risks & Mitigations
 
