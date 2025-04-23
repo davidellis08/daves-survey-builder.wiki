@@ -1,8 +1,8 @@
 ## Overview
 
-This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyze surveys. The system supports the following key features to test:
+This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyse surveys. The system supports the following key features to test:
 
-* Section-based survey organization
+* Section-based survey organisation
 * Multi-page survey layout
 * Anonymous response collection
 * Response analytics
@@ -19,13 +19,12 @@ This QA plan outlines the approach for testing the survey system, which allows u
 Manual regression testing of:
 - Survey creation with sections, page, and question types
 - Multi-page survey with sections, pages and question types
-- Anonymous response collection and review
+- Anonymous response collection
 - Survey response analytics
 - Survey submission functionality
 Automation testing of critical user flows
 
 ### Out of Scope
-- User authentication
 - Security
 - Performance
 - Accessibility
