@@ -46,11 +46,18 @@ Automation testing of critical user flows
 ## Test Types
 
 ### 1. Functional/Regression Testing
-- Google Sheets-based regression pack updated with each sprint
+- Gherkin scenarios
+- Google Sheets-based regression pack
 
 ### 2. API Testing
-- Using Postman to validate all provided endpoints
-- Positive, negative, and edge-case validation
+- Using Postman to validate all endpoints
+* GET /surveys - Retrieves all surveys
+* GET /survey/:id - Retrieves a specific survey
+* POST /survey - Creates a new survey
+* DELETE /survey/:id - Deletes a survey
+* POST /survey/:id/response - Submits a response
+* GET /survey/:id/responses - Retrieves responses
+- Positive and negative tests
 
 ### 3. Usability 
 - Manual common sense checks for survey navigation and UI consistency
