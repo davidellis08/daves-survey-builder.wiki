@@ -1,118 +1,96 @@
 Welcome to the daves-survey-builder wiki!
 
-# 🧪 Quality Assurance Plan – Survey System
+# QA Plan - Survey Builder
 
-## 📋 Overview
+## Overview
 
-This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyze surveys. The system supports section-based surveys, multi-page layouts, anonymous submissions, analytics, and review-before-submission functionality.
+This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyze surveys. The system supports the following key features to test:
 
----
-
-## 🧭 Objectives
-
-- Ensure all critical functionalities work as expected across devices and browsers.
-- Validate user flows for survey creation, completion, and analytics.
-- Guarantee system stability via regression testing.
-- Verify API endpoints for correctness and robustness.
-- Provide clear documentation and traceability from scenarios to execution.
+* Section-based survey organization
+* Multi-page survey layout
+* Anonymous response collection
+* Response analytics
+* Review submission functionality
 
 ---
 
-## 📦 Scope
+## Objectives
 
-### ✅ In Scope
-- Survey creation with sections, pages, and question types
+* Create a manual regression test pack
+* Write automated test cases for critical user flows
+
+---
+
+## Scope
+
+### In Scope
+- Survey creation with sections, page, and question types
+- Multi-page survey with sections, pages and question types
 - Anonymous response collection and review
-- Multi-page survey navigation
 - Survey response analytics
-- Admin access and management
+- Survey submission functionality
 
-### ❌ Out of Scope
-- User authentication (assumed handled separately)
-- Localization/translation
-- Mobile app (if applicable) — unless specifically requested
+### Out of Scope
+- User authentication
+- Security
+- Performance
+- Accessibility
+- Browser compatibility
 
 ---
 
-## 🔧 Tools
+## Tools
 
-| Purpose                   | Tool/Platform    |
-|---------------------------|------------------|
-| Manual test execution     | Google Sheets     |
-| Test case design (BDD)    | Gherkin (Given/When/Then) |
-| API testing & automation  | Postman (and Newman for CLI) |
-| Test management           | Google Drive + Confluence |
-| Documentation             | Confluence        |
-| Defect tracking           | Jira / GitHub Issues (as used by dev team) |
+Regression test case creation - Gherkin
+Regression test case execution tracking - Google sheets
+Automated API testing - Postman
+Documentation - Github wiki
+Defect tracking - JIRA (out of scope)
 
 ---
 
 ## 🛠️ Test Types
 
-### 1. Functional Testing
-- Based on user stories, features, and acceptance criteria
-- Both manual and automated (API level)
-
-### 2. Regression Testing
+### 1. Functional/Regression Testing
 - Google Sheets-based regression pack updated with each sprint
 
-### 3. API Testing
+### 2. API Testing
 - Using Postman to validate all provided endpoints
 - Positive, negative, and edge-case validation
 
-### 4. Usability & UX Feedback
-- Manual checks for multi-page navigation, review UX, and survey clarity
+### 3. Usability 
+- Manual common sense checks for survey navigation and UI consistency
 
 ---
 
 ## 🧾 Test Artifacts
 
-- **Gherkin Scenarios**: Stored in Confluence & Google Sheets
+- **Gherkin Scenarios**: Stored in Github & Google Sheets
 - **Manual Test Cases**: Execution tracked in Google Sheets
-- **Automated API Tests**: Postman collection (stored in Git repo or shared drive)
-- **Bug Reports**: Logged in Jira with link to scenario/test case
-- **Test Evidence**: Screenshots and results stored in shared Google Drive folder
-
+- **Automated API Tests**: Postman collection  < github link?>
+- **Bug Reports**: tbc
 ---
 
-## 🔁 Test Cycles
+## Entry and Exit Criteria
 
-### 🔹 Test Cycle 1 – Feature Validation
-- Manual validation of each core feature as it is delivered
-- Bug reports filed immediately
-
-### 🔹 Test Cycle 2 – Regression Pack Run
-- Run full Google Sheets regression pack before UAT/demo
-
-### 🔹 Test Cycle 3 – API Validation
-- Run Postman collection against staging before production deployment
-
----
-
-## 📊 Entry and Exit Criteria
-
-### ✅ Entry Criteria
-- Features deployed to staging
-- APIs accessible with stable test data
-- Functional requirements defined
+### Entry Criteria
+- Features deployed to test environment
 
 ### ✅ Exit Criteria
 - All critical tests passed
-- No critical/high severity bugs open
+- No critical bugs open
 - Regression pack completed
-- Automated tests passed (Postman)
+- Automated tests passed
 
 ---
 
 ## 👥 Roles & Responsibilities
 
-| Role          | Responsibility                           |
-|---------------|-------------------------------------------|
-| QA Lead       | Test planning, process setup, reporting   |
-| Manual Tester | Execute manual test cases, log defects    |
-| Automation QA | Build and run Postman tests               |
-| Developer     | Fix bugs and support with test data       |
-| Product Owner | Provide business logic and acceptance criteria |
+| Role          | Responsibility                   |
+|---------------|----------------------------------|
+| Test Engineer | Create manual and automated tests|
+| Developer     | Fix issues                       |
+| Product Owner | Provide business scenarios |
 
 ---
 
