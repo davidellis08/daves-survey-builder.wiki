@@ -1,7 +1,3 @@
-Welcome to the daves-survey-builder wiki!
-
-# QA Plan - Survey Builder
-
 ## Overview
 
 This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyze surveys. The system supports the following key features to test:
