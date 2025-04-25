@@ -16,13 +16,13 @@ This QA plan outlines the approach for testing the survey system, which allows u
 ## Scope
 
 ### In Scope
-Manual regression testing of:
+* Manual regression testing of:
 - Survey creation with sections, page, and question types
 - Multi-page survey with sections, pages and question types
 - Anonymous response collection
 - Survey response analytics
 - Survey submission functionality
-Automation testing of critical user flows
+* Automation testing of critical user flows
 
 ### Out of Scope
 - Security
@@ -36,11 +36,11 @@ Automation testing of critical user flows
 * Regression test case execution tracking - Google sheets
 * Automated API testing - Postman
 * Documentation - Github wiki
-* Defect tracking - JIRA (out of scope)
+* Defect tracking - Github issues (out of scope)
 
 ## Test Types
 
-### 1. Functional/Regression Testing
+### 1. Regression Testing
 - Gherkin scenarios
 - Google Sheets-based regression pack
 
@@ -54,20 +54,19 @@ Automation testing of critical user flows
 * GET /survey/:id/responses - Retrieves responses
 - Positive and negative tests
 
-### 3. Usability 
-- Manual common sense checks for survey navigation and UI consistency
-
 ## Test Artifacts
 
 - **Gherkin Scenarios**: Stored in Github & Google Sheets
-- **Manual Test Cases**: Execution tracked in Google Sheets
+- **Test Execution**: Execution tracked in Google Sheets
 - **Automated API Tests**: Postman collection  < github link?>
-- **Bug Reports**: tbc
 
 ## Entry and Exit Criteria
 
 ### Entry Criteria
 - Features deployed to test environment
+- Functional testing complete
+- All critical tests passed
+- No critical bugs open
 
 ### Exit Criteria
 - All critical tests passed
@@ -87,8 +86,8 @@ Automation testing of critical user flows
 
 | Risk                                | Mitigation                                      |
 |-------------------------------------|-------------------------------------------------|
-| Unmet stakeholder requirements      | Give demo to stakeholders  | 
-| Untested scenarios                  | Prioirtise UAT             |
+| Unmet stakeholder requirements as little documentation     | Give demo to stakeholders  | 
+| Untested scenarios                  | Distribute regression to stakeholders             |
 ---
 
 
