@@ -6,6 +6,6 @@
 
 ## Possible Improvements
 
-On the surveys page (http://localhost:5173/surveys) it may be useful to have button to take the user directly to the statistics page.
-Confirmation page before deleting survey
+1. On the surveys page (http://localhost:5173/surveys) it may be useful to have button to take the user directly to the statistics page.
+2. Confirmation page before deleting survey
 
