@@ -25,6 +25,7 @@ This QA plan outlines the approach for testing the survey system, which allows u
 - Survey submission functionality
 
 ### Out of Scope
+- Functional testing
 - Security
 - Performance
 - Accessibility
