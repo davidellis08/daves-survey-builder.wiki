@@ -3,6 +3,10 @@
 3. Naming is inconsistent - assessments are also described as surveys. There are buttons titled 'View Survey Details' and 'Go to my surveys ' , and also 'Create Assessment'.
 5. When taking the survey as a user, using the link the user has admin access!
 
+## Question for dev
+
+1. Unable to test the api, appears the implementation is missing the server - just a javascript object in the front end to simulate http calls. Please confirm.
+
 ## Possible Improvements
 
 1. On the surveys page (http://localhost:5173/surveys) it may be useful to have button to take the user directly to the statistics page.
