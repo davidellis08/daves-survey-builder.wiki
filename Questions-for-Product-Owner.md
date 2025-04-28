@@ -2,7 +2,7 @@
 2. Should the results analytics be formatted per response? At the moment they are collated and individual responses cannot be viewed
 3. Naming is inconsistent - assessments are also described as surveys. There are buttons titled 'View Survey Details' and 'Go to my surveys ' , and also 'Create Assessment'.
 4. When taking the survey as a user, using the link the user has admin access!
-5. It is possible ot create a survey without a mandatory question
+5. It is possible to create a survey without a mandatory question
 
 ## Question for dev
 
