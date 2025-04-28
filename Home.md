@@ -1,7 +1,7 @@
 ## QA Plan
 ## Overview
 
-This QA plan outlines the approach for testing the survey system, which allows users to create, distribute, and analyse surveys. The system supports the following key features to test:
+This QA plan outlines the approach for regression testing the survey builder system, which allows users to create, distribute, and analyse surveys. The system supports the following key features:
 
 * Section-based survey organisation
 * Multi-page survey layout
@@ -30,7 +30,7 @@ This QA plan outlines the approach for testing the survey system, which allows u
 - Performance
 - Accessibility
 - Browser compatibility
-- automation task
+- Automation task
 
 ## Tools
 
@@ -48,7 +48,7 @@ This QA plan outlines the approach for testing the survey system, which allows u
 
 ## Test Artifacts
 
-- **Gherkin Scenarios**: Stored in Github & Google Sheets
+- **Gherkin Scenarios**: .feature files
 - **Test Execution**: Execution tracked in Google Sheets
 - **Issue reports**: Github issues
 
@@ -69,7 +69,7 @@ This QA plan outlines the approach for testing the survey system, which allows u
 
 | Role          | Responsibility                   |
 |---------------|----------------------------------|
-| Test Engineer | Create manual and automated tests|
+| Test Engineer | Create manual regression and raise issues|
 | Developer     | Fix issues                       |
 | Product Owner | Provide business scenarios |
 
