@@ -30,6 +30,7 @@ This QA plan outlines the approach for testing the survey system, which allows u
 - Performance
 - Accessibility
 - Browser compatibility
+- automation task
 
 ## Tools
 
