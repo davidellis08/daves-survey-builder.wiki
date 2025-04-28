@@ -1,12 +1,12 @@
 1. When a survey with results is deleted, should the result also be deleted? This is currently implemented. 
 2. Should the results analytics be formatted per response? At the moment they are collated and individual responses cannot be viewed
 3. Naming is inconsistent - assessments are also described as surveys. There are buttons titled 'View Survey Details' and 'Go to my surveys ' , and also 'Create Assessment'.
-4. When taking the survey as a user, using the link the user has admin access!
-5. It is possible to create a survey without a mandatory question
+4. When taking the survey as a user, using the link the user has admin access. Should the concept of Admin and User be implemented?
+5. It is possible to create a survey without a mandatory question, leading to responses with potentially no information.
 
 ## Question for dev
 
-1. Unable to test the api, appears the implementation is missing the server - just a javascript object in the front end to simulate http calls. Please confirm.
+1. Unable to test the api, appears the implementation is missing the server? Please confirm
 
 ## Possible Improvements
 
